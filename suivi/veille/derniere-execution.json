@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "debut": "2026-12-01T05:53:43.340Z",
+  "debut": "2026-12-01T23:56:29.227Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
@@ -10,7 +10,7 @@
     "economie-gouv": "ok"
   },
   "nouveautes": [],
-  "changements": true,
+  "changements": false,
   "alerte": false,
-  "fin": "2026-12-01T05:53:52.892Z"
+  "fin": "2026-12-01T23:56:34.002Z"
 }
