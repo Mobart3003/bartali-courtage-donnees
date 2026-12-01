@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "debut": "2026-11-30T16:59:10.138Z",
+  "date": "2026-12-01",
+  "debut": "2026-12-01T05:53:43.340Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
@@ -9,10 +9,8 @@
     "service-public-liste": "ok",
     "economie-gouv": "ok"
   },
-  "nouveautes": [
-    "2026-11-30 · Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans"
-  ],
+  "nouveautes": [],
   "changements": true,
   "alerte": false,
-  "fin": "2026-11-30T16:59:17.598Z"
+  "fin": "2026-12-01T05:53:52.892Z"
 }
