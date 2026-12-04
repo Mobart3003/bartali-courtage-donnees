@@ -1,29 +1,29 @@
 {
   "sources": {
     "tauxMoyen": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     },
     "usure": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     },
     "bce": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     },
     "service-public": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     },
     "economie-gouv": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     },
     "service-public-liste": {
-      "dernierSucces": "2026-12-03",
+      "dernierSucces": "2026-12-04",
       "echecsConsecutifs": 0
     }
   },
-  "derniereExecution": "2026-12-03T17:21:54.067Z"
+  "derniereExecution": "2026-12-04T05:59:53.627Z"
 }
