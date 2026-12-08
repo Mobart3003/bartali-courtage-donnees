@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genereLe": "2026-12-08T04:28:47.683Z",
- "donneesDu": "2026-11-30",
+ "genereLe": "2026-12-08T16:47:58.603Z",
+ "donneesDu": "2026-12-08",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
@@ -28,6 +28,13 @@
   }
  },
  "actualites": [
+  {
+   "date": "2026-12-08",
+   "titre": "Loyers impayés et aides au logement : les règles vont évoluer",
+   "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18832",
+   "source": "Service-Public.gouv.fr",
+   "categorie": "Location"
+  },
   {
    "date": "2026-11-30",
    "titre": "Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans",

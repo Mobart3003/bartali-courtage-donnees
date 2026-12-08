@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "debut": "2026-12-08T04:28:41.011Z",
+  "debut": "2026-12-08T16:47:44.083Z",
   "sources": {
     "tauxMoyen": "échec : la synthèse ne confirme pas la valeur du tableau",
     "usure": "ok",
@@ -9,8 +9,10 @@
     "service-public-liste": "ok",
     "economie-gouv": "ok"
   },
-  "nouveautes": [],
+  "nouveautes": [
+    "2026-12-08 · Loyers impayés et aides au logement : les règles vont évoluer"
+  ],
   "changements": true,
-  "alerte": false,
-  "fin": "2026-12-08T04:28:47.640Z"
+  "alerte": true,
+  "fin": "2026-12-08T16:47:58.557Z"
 }
