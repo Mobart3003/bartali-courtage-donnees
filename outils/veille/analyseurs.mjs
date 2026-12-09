@@ -71,7 +71,13 @@ export function analyserCreditsParticuliers(html, periodeAttendue) {
   if (valeurs.some(v => !(v > 0.3 && v < 9))) throw new ErreurSource(`valeurs hors plage : ${valeurs}`);
   const periode = colonnes[3];
   if (periodeAttendue && periode !== periodeAttendue) throw new ErreurSource(`période ${periode} ≠ ${periodeAttendue}`);
-  const synthese = t.match(/hors renégociations\)[^.%]{0,80}?(\d+,\d+)\s*%/i);
+  // La phrase de synthèse a changé de formulation : « …(hors renégociations) … atteindre 3,32 % » (août 2026), puis
+  // « …taux d'intérêt moyen (3,37 % hors assurance et frais en octobre… » (octobre 2026). La page d'octobre contient aussi,
+  // plus bas, « …(hors renégociations) aux ménages s'élève à 3,38 % » (zone euro, ménages ≠ particuliers) que l'ancien motif
+  // capturait à tort, d'où l'échec : le motif le plus précis passe en premier. Dans tous les cas la valeur de la synthèse
+  // doit égaler celle du tableau, sinon la source est refusée.
+  const synthese = t.match(/taux d'intérêt moyen\s*\((\d+,\d+)\s*%\s*hors assurance/i)
+    ?? t.match(/hors renégociations\)[^.%]{0,80}?(\d+,\d+)\s*%/i);
   if (!synthese || nombreFr(synthese[1]) !== valeurs[3]) throw new ErreurSource('la synthèse ne confirme pas la valeur du tableau');
   // Taux moyen des crédits relais (même tableau) : facultatif, retenu seulement s'il est lisible et plausible.
   const lr = apres.match(/dont crédits relais\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)/i);

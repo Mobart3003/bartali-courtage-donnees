@@ -25,6 +25,17 @@ test('Banque de France : refuse une valeur du tableau non confirmée par la synt
   assert.throws(() => analyserCreditsParticuliers(html, '2026-08'), /synthèse/);
 });
 
+test('Banque de France : octobre 2026 (nouvelle formulation de la synthèse) = 3,37 %', () => {
+  const r = analyserCreditsParticuliers(fx('bdf-credits-2026-10.html'), '2026-10');
+  assert.equal(r.valeur, 3.37);
+  assert.equal(r.periode, '2026-10');
+});
+
+test('Banque de France : nouvelle formulation, valeur du tableau non confirmée → refus', () => {
+  const html = fx('bdf-credits-2026-10.html').replace('(3,37 % hors assurance', '(3,41 % hors assurance');
+  assert.throws(() => analyserCreditsParticuliers(html, '2026-10'), /synthèse/);
+});
+
 test('Banque de France : page sans tableau → erreur, jamais de valeur inventée', () => {
   assert.throws(() => analyserCreditsParticuliers('<html><body>Maintenance</body></html>'), ErreurSource);
 });
