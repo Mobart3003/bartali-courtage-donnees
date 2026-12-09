@@ -2,30 +2,30 @@
   "sources": {
     "tauxMoyen": {
       "dernierSucces": "2026-12-06",
-      "echecsConsecutifs": 3,
+      "echecsConsecutifs": 4,
       "derniereErreur": "la synthèse ne confirme pas la valeur du tableau",
-      "derniereErreurLe": "2026-12-08"
+      "derniereErreurLe": "2026-12-09"
     },
     "usure": {
-      "dernierSucces": "2026-12-08",
+      "dernierSucces": "2026-12-09",
       "echecsConsecutifs": 0
     },
     "bce": {
-      "dernierSucces": "2026-12-08",
+      "dernierSucces": "2026-12-09",
       "echecsConsecutifs": 0
     },
     "service-public": {
-      "dernierSucces": "2026-12-08",
+      "dernierSucces": "2026-12-09",
       "echecsConsecutifs": 0
     },
     "economie-gouv": {
-      "dernierSucces": "2026-12-08",
+      "dernierSucces": "2026-12-09",
       "echecsConsecutifs": 0
     },
     "service-public-liste": {
-      "dernierSucces": "2026-12-08",
+      "dernierSucces": "2026-12-09",
       "echecsConsecutifs": 0
     }
   },
-  "derniereExecution": "2026-12-08T16:47:58.557Z"
+  "derniereExecution": "2026-12-09T01:20:39.805Z"
 }
