@@ -1,10 +1,8 @@
 {
   "sources": {
     "tauxMoyen": {
-      "dernierSucces": "2026-12-06",
-      "echecsConsecutifs": 4,
-      "derniereErreur": "la synthèse ne confirme pas la valeur du tableau",
-      "derniereErreurLe": "2026-12-09"
+      "dernierSucces": "2026-12-09",
+      "echecsConsecutifs": 0
     },
     "usure": {
       "dernierSucces": "2026-12-09",
@@ -27,5 +25,5 @@
       "echecsConsecutifs": 0
     }
   },
-  "derniereExecution": "2026-12-09T01:20:39.805Z"
+  "derniereExecution": "2026-12-09T02:04:37.786Z"
 }

@@ -1,16 +1,16 @@
 {
  "version": 1,
- "genereLe": "2026-12-09T01:20:39.853Z",
- "donneesDu": "2026-12-08",
+ "genereLe": "2026-12-09T02:04:37.838Z",
+ "donneesDu": "2026-12-09",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
-   "valeur": 3.32,
+   "valeur": 3.37,
    "relais": 3.82,
-   "periode": "2026-09",
-   "periodeLibelle": "septembre 2026",
-   "sourceUrl": "https://www.banque-france.fr/fr/statistiques/credit/credits-aux-particuliers-2026-09",
-   "expire": "2027-01-08"
+   "periode": "2026-10",
+   "periodeLibelle": "octobre 2026",
+   "sourceUrl": "https://www.banque-france.fr/fr/statistiques/credit/credits-aux-particuliers-2026-10",
+   "expire": "2027-02-08"
   },
   "usure": {
    "vingtAnsEtPlus": 5.4,
