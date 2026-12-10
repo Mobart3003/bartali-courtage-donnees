@@ -1,16 +1,16 @@
 {
   "date": "2026-12-10",
-  "debut": "2026-12-10T05:48:50.824Z",
+  "debut": "2026-12-10T20:56:08.368Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
     "bce": "ok",
-    "service-public": "échec : flux RSS sans élément",
-    "service-public-liste": "échec : aucune carte d’actualité reconnue",
+    "service-public": "ok",
+    "service-public-liste": "ok",
     "economie-gouv": "ok"
   },
   "nouveautes": [],
   "changements": false,
   "alerte": false,
-  "fin": "2026-12-10T05:48:56.851Z"
+  "fin": "2026-12-10T20:56:14.319Z"
 }
