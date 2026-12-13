@@ -1,16 +1,16 @@
 {
   "date": "2026-12-13",
-  "debut": "2026-12-13T05:59:39.360Z",
+  "debut": "2026-12-13T19:58:50.172Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
     "bce": "ok",
-    "service-public": "ok",
-    "service-public-liste": "ok",
+    "service-public": "échec : https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss : fetch failed",
+    "service-public-liste": "échec : https://www.service-public.gouv.fr/particuliers/actualites : fetch failed",
     "economie-gouv": "ok"
   },
   "nouveautes": [],
   "changements": false,
   "alerte": false,
-  "fin": "2026-12-13T05:59:42.903Z"
+  "fin": "2026-12-13T19:59:47.239Z"
 }

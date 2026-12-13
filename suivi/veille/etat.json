@@ -14,7 +14,9 @@
     },
     "service-public": {
       "dernierSucces": "2026-12-13",
-      "echecsConsecutifs": 0
+      "echecsConsecutifs": 1,
+      "derniereErreur": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss : fetch failed",
+      "derniereErreurLe": "2026-12-13"
     },
     "economie-gouv": {
       "dernierSucces": "2026-12-13",
@@ -22,8 +24,10 @@
     },
     "service-public-liste": {
       "dernierSucces": "2026-12-13",
-      "echecsConsecutifs": 0
+      "echecsConsecutifs": 1,
+      "derniereErreur": "https://www.service-public.gouv.fr/particuliers/actualites : fetch failed",
+      "derniereErreurLe": "2026-12-13"
     }
   },
-  "derniereExecution": "2026-12-13T05:59:42.903Z"
+  "derniereExecution": "2026-12-13T19:59:47.239Z"
 }
