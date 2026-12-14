@@ -1,33 +1,29 @@
 {
   "sources": {
     "tauxMoyen": {
-      "dernierSucces": "2026-12-13",
+      "dernierSucces": "2026-12-14",
       "echecsConsecutifs": 0
     },
     "usure": {
-      "dernierSucces": "2026-12-13",
+      "dernierSucces": "2026-12-14",
       "echecsConsecutifs": 0
     },
     "bce": {
-      "dernierSucces": "2026-12-13",
+      "dernierSucces": "2026-12-14",
       "echecsConsecutifs": 0
     },
     "service-public": {
-      "dernierSucces": "2026-12-13",
-      "echecsConsecutifs": 1,
-      "derniereErreur": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss : fetch failed",
-      "derniereErreurLe": "2026-12-13"
+      "dernierSucces": "2026-12-14",
+      "echecsConsecutifs": 0
     },
     "economie-gouv": {
-      "dernierSucces": "2026-12-13",
+      "dernierSucces": "2026-12-14",
       "echecsConsecutifs": 0
     },
     "service-public-liste": {
-      "dernierSucces": "2026-12-13",
-      "echecsConsecutifs": 1,
-      "derniereErreur": "https://www.service-public.gouv.fr/particuliers/actualites : fetch failed",
-      "derniereErreurLe": "2026-12-13"
+      "dernierSucces": "2026-12-14",
+      "echecsConsecutifs": 0
     }
   },
-  "derniereExecution": "2026-12-13T19:59:47.239Z"
+  "derniereExecution": "2026-12-14T05:44:14.739Z"
 }
