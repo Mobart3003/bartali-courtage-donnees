@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genereLe": "2026-12-16T07:24:25.492Z",
- "donneesDu": "2026-12-09",
+ "genereLe": "2026-12-16T16:01:22.544Z",
+ "donneesDu": "2026-12-16",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
@@ -28,6 +28,20 @@
   }
  },
  "actualites": [
+  {
+   "date": "2026-12-16",
+   "titre": "Ce qui change en janvier 2027",
+   "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18706",
+   "source": "Service-Public.gouv.fr",
+   "categorie": "Logement et énergie"
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Location en zone tendue et encadrement des loyers : ce qu’il faut savoir",
+   "lien": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/location-en-zone-tendue-et-encadrement-des-loyers-ce-quil-faut-savoir",
+   "source": "economie.gouv.fr",
+   "categorie": "Location"
+  },
   {
    "date": "2026-12-08",
    "titre": "Loyers impayés et aides au logement : les règles vont évoluer",
