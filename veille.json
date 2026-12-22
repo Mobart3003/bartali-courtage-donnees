@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genereLe": "2026-12-22T12:45:29.234Z",
+ "genereLe": "2026-12-22T20:53:44.553Z",
  "donneesDu": "2026-12-16",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
@@ -22,9 +22,9 @@
   "bce": {
    "valeur": 2.5,
    "depuis": "2026-09-16",
-   "observeLe": "2026-12-15",
+   "observeLe": "2026-12-22",
    "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
-   "expire": "2027-01-05"
+   "expire": "2027-01-12"
   }
  },
  "actualites": [

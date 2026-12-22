@@ -1,16 +1,16 @@
 {
   "date": "2026-12-22",
-  "debut": "2026-12-22T12:44:42.419Z",
+  "debut": "2026-12-22T20:53:36.141Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
-    "bce": "échec : https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=400&format=csvdata : The operation was aborted due to timeout",
+    "bce": "ok",
     "service-public": "ok",
     "service-public-liste": "ok",
     "economie-gouv": "ok"
   },
   "nouveautes": [],
-  "changements": false,
+  "changements": true,
   "alerte": false,
-  "fin": "2026-12-22T12:45:29.181Z"
+  "fin": "2026-12-22T20:53:44.486Z"
 }
