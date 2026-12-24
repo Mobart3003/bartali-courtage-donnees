@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genereLe": "2026-12-24T12:32:40.405Z",
- "donneesDu": "2026-12-23",
+ "genereLe": "2026-12-24T20:42:51.492Z",
+ "donneesDu": "2026-12-24",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
@@ -28,6 +28,13 @@
   }
  },
  "actualites": [
+  {
+   "date": "2026-12-24",
+   "titre": "APL, ALS, ALF : quelles aides au logement pour quelle situation ?",
+   "lien": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/beneficier-daides-et-de-reductions-dimpots/apl-als-alf-quelles-aides-au-logement-pour-quelle-situation",
+   "source": "economie.gouv.fr",
+   "categorie": "Location"
+  },
   {
    "date": "2026-12-16",
    "titre": "Ce qui change en janvier 2027",
