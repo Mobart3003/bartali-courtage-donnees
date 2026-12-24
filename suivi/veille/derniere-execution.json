@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "debut": "2026-12-23T20:46:06.897Z",
+  "date": "2026-12-24",
+  "debut": "2026-12-24T12:32:07.572Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
@@ -12,5 +12,5 @@
   "nouveautes": [],
   "changements": false,
   "alerte": false,
-  "fin": "2026-12-23T20:46:12.069Z"
+  "fin": "2026-12-24T12:32:40.359Z"
 }
