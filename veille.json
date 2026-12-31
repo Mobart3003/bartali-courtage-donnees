@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genereLe": "2026-12-31T13:11:23.445Z",
- "donneesDu": "2026-12-24",
+ "genereLe": "2026-12-31T21:26:37.548Z",
+ "donneesDu": "2026-12-31",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
@@ -28,6 +28,13 @@
   }
  },
  "actualites": [
+  {
+   "date": "2026-12-30",
+   "titre": "Particuliers : ce qui change au 1er janvier 2027",
+   "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027",
+   "source": "economie.gouv.fr",
+   "categorie": "Financement"
+  },
   {
    "date": "2026-12-24",
    "titre": "APL, ALS, ALF : quelles aides au logement pour quelle situation ?",

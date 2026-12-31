@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "debut": "2026-12-31T13:11:17.792Z",
+  "debut": "2026-12-31T21:26:30.145Z",
   "sources": {
     "tauxMoyen": "ok",
     "usure": "ok",
@@ -9,8 +9,10 @@
     "service-public-liste": "ok",
     "economie-gouv": "ok"
   },
-  "nouveautes": [],
-  "changements": false,
+  "nouveautes": [
+    "2026-12-30 · Particuliers : ce qui change au 1er janvier 2027"
+  ],
+  "changements": true,
   "alerte": false,
-  "fin": "2026-12-31T13:11:23.392Z"
+  "fin": "2026-12-31T21:26:37.496Z"
 }
