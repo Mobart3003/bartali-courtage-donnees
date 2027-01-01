@@ -42,18 +42,18 @@
     "detecteLe": "2026-12-09"
   },
   "usure": {
-    "applicableDepuis": "2026-11-20",
+    "applicableDepuis": "2027-01-01",
     "vingtAnsEtPlus": {
-      "tem": 4.05,
-      "usure": 5.4
+      "tem": 4.15,
+      "usure": 5.53
     },
     "dixAVingtAns": {
-      "tem": 3.51,
-      "usure": 4.68
+      "tem": 3.55,
+      "usure": 4.73
     },
     "source": "Banque de France — Taux d'usure",
-    "sourceUrl": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4",
-    "detecteLe": "2026-11-09"
+    "sourceUrl": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+    "detecteLe": "2027-01-01"
   },
   "bce": {
     "valeur": 2.75,

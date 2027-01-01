@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genereLe": "2026-12-31T21:26:37.548Z",
- "donneesDu": "2026-12-31",
+ "genereLe": "2027-01-01T13:43:17.184Z",
+ "donneesDu": "2027-01-01",
  "avertissement": "Données nationales indicatives, sans valeur contractuelle. Le taux proposé dépend du profil et du projet.",
  "indicateurs": {
   "tauxMoyen": {
@@ -13,11 +13,11 @@
    "expire": "2027-02-08"
   },
   "usure": {
-   "vingtAnsEtPlus": 5.4,
-   "dixAVingtAns": 4.68,
-   "applicableDepuis": "2026-11-20",
-   "sourceUrl": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4",
-   "expire": "2027-02-19"
+   "vingtAnsEtPlus": 5.53,
+   "dixAVingtAns": 4.73,
+   "applicableDepuis": "2027-01-01",
+   "sourceUrl": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+   "expire": "2027-03-31"
   },
   "bce": {
    "valeur": 2.75,
